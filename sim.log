@@ -1,0 +1,7 @@
+UVM_INFO: Simulation started
+UVM_INFO: Reset completed
+UVM_WARNING: FIFO almost full
+UVM_ERROR: Data mismatch detected
+UVM_INFO: AXI transaction completed
+UVM_ERROR: Address mismatch detected
+UVM_INFO: Simulation finished
